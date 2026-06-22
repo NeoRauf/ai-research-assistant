@@ -31,6 +31,28 @@ React, Claude, Tavily, and OpenAI embeddings.
 - Anthropic Claude
 - Tavily
 
+## Screenshots
+
+### Front
+![Front](screenshots/front.png)
+
+### Create Research Task
+![Create Task](screenshots/create_task.png)
+
+### History
+![History](screenshots/history.png)
+
+### Final Report
+![Final Report](screenshots/final_report.png)
+
+### Backend
+![Backend](screenshots/backend.png)
+
+### Backend Logs
+![Backend LOgs](screenshots/backend_logs.png)
+
+
+
 ## Installation
 
 1. Clone the repository:
@@ -38,3 +60,4 @@ React, Claude, Tavily, and OpenAI embeddings.
 ```bash
 git clone https://github.com/YOUR_USERNAME/mock-ai-project.git
 cd mock-ai-project
+
